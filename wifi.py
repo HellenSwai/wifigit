@@ -1,4 +1,4 @@
-
+#try contibute
 
 import subprocess
 wifi_data = subprocess.check_output("netsh wlan show profiles",1).decode("utf-8")
